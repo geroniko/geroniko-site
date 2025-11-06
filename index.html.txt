@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GeRoNiKo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">🎤 GeRoNiKo</div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Work</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="menu-toggle" id="menuToggle">☰</div>
+    </nav>
+  </header>
+
+  <section id="hero" class="hero">
+    <h1>I'm <span class="highlight">GeRoNiKo</span></h1>
+    <p class="tagline">"Say It Twice So They Never Forget It"</p>
+    <a href="#projects" class="btn">Explore My World</a>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About</h2>
+    <p>Hey, I'm GeRoNiKo — a digital creator, voice with a vibe, and lover of storytelling. Whether it's visuals, vibes, or vocals — I'm building moments people remember.</p>
+  </section>
+
+  <section id="projects" class="projects">
+    <h2>My Work</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <h3>Creative Drop #1</h3>
+        <p>Short-form video experiment on rhythm and emotion.</p>
+      </div>
+      <div class="project-card">
+        <h3>Sound Design Snippet</h3>
+        <p>Custom layered beats & ambient FX samples.</p>
+      </div>
+      <div class="project-card">
+        <h3>Visual Loop Series</h3>
+        <p>Looped visuals for meditative or performance backgrounds.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Connect with Me</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 GeRoNiKo. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
